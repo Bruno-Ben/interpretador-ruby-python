@@ -1,0 +1,14 @@
+limite = 5
+mensagem = "Teste do Grupo 14"
+
+puts mensagem
+print "Iniciando a contagem..."
+
+for i in 1..limite
+    puts i
+end
+
+
+if limite == 5
+    puts "Finalizado com sucesso!"
+end

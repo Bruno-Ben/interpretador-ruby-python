@@ -1,0 +1,8 @@
+limite = 10 @ 5
+
+for i 1..5
+    puts i
+end
+
+
+puts variavel_fantasma
